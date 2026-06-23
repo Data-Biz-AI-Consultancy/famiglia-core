@@ -8,7 +8,7 @@
     "test:frontend": "cd src/famiglia_core/command_center/frontend && npx vitest run"
   },
   "devDependencies": {
-    "semantic-release": "^24.0.0",
+    "semantic-release": "^25.0.5",
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/git": "^10.0.1",
     "@semantic-release/github": "^10.0.0",
